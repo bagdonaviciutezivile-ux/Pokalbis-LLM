@@ -1,0 +1,24 @@
+{
+  "name": "openai-chatbot",
+  "version": "1.0.0",
+  "description": "Terminalinis chatbot su OpenAI API",
+  "main": "chatbot.js",
+  "type": "module",
+  "scripts": {
+    "start": "node chatbot.js",
+    "web": "node server.js"
+  },
+  "keywords": [
+    "chatbot",
+    "openai",
+    "terminal"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "express": "^4.22.1",
+    "openai": "^4.20.0",
+    "readline": "^1.3.0"
+  }
+}
